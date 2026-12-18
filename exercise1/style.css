@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  background-color: #06148073;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.scroll-wrap {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.scroll-container {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+}
+
+.scroll-content {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 20s linear infinite;
+}
+
+.item {
+  flex-shrink: 0;
+  margin: 0 12px;
+  transition: transform 0.3s ease;
+}
+
+.item img {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Pause scrolling when hovering over the container */
+.scroll-container:hover .scroll-content {
+  animation-play-state: paused;
+}
+
+/* Slight zoom effect when hovering over an individual image */
+.item:hover {
+  transform: scale(1.05);
+}
+
+/* Right-to-left continuous scrolling animation */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

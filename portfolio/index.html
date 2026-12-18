@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sreyleak Lam — Developer Portfolio &amp; CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- ======================================================================
+       NAVBAR
+       ====================================================================== -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand">
+                <span class="brand-badge">&lt;/&gt;</span>
+                <span id="navName">Sreyleak Lam</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#courses">Courses</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#cv">CV</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="btn btn-ghost btn-sm" id="openCustomize">Customize</button>
+                <button type="button" class="icon-btn" id="themeBtn" aria-label="Toggle Light/Dark Theme"
+                    title="Toggle Theme">
+                    <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg id="iconMoon" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button type="button" class="icon-btn hamburger" id="menuBtn" aria-label="Toggle Menu">&#9776;</button>
+            </div>
+        </div>
+
+        <div class="mobile-drawer" id="mobileDrawer">
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#timeline">Timeline</a>
+            <a href="#cv">CV</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ======================================================================
+         HERO
+         ====================================================================== -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span>
+                        Available for Internships &amp; Entry-Level Roles
+                    </div>
+                    <h1>Hi, I'm <span class="gradient-text" id="heroName">Sreyleak Lam</span>.<br />Building clean
+                        software.</h1>
+                    <div class="typing-line" aria-live="polite">
+                        <span id="typingText"></span><span class="cursor"></span>
+                    </div>
+                    <p>
+                        Computer Science student combining low-level foundations in C, C++, and Java with responsive
+                        modern web development in HTML5, CSS3, Bootstrap, JavaScript, and React.js.
+                    </p>
+                    <div class="cta-row">
+                        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                        <a href="#cv" class="btn btn-ghost">View Full CV</a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
+                    <div class="socials">
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-btn"
+                            aria-label="GitHub" title="GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn"
+                            aria-label="LinkedIn" title="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="mailto:sreyleak.lam@example.com" class="social-btn" id="heroEmailLink"
+                            aria-label="Email" title="Email">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="win-dots"><span></span><span></span><span></span></div>
+                        <span>developer.js</span>
+                    </div>
+                    <pre><code><span class="kw">const</span> <span class="fn">developer</span> = {
+  <span class="pr">name</span>: <span class="str" id="codeName">"Sreyleak Lam"</span>,
+  <span class="pr">location</span>: <span class="str" id="codeLoc">"Phnom Penh, KH"</span>,
+  <span class="pr">core</span>: [<span class="str">"C"</span>, <span class="str">"C++"</span>, <span class="str">"Java"</span>],
+  <span class="pr">web</span>: [<span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>, <span class="str">"Bootstrap"</span>, <span class="str">"JS"</span>, <span class="str">"React.js"</span>],
+  <span class="pr">openToWork</span>: <span class="kw">true</span>
+};</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         ABOUT ME
+         ====================================================================== -->
+        <section id="about" class="band">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="kicker">About Me</span>
+                        <h2 class="sec-title">Strong fundamentals, modern execution</h2>
+                    </div>
+                </div>
+
+                <div class="glass about-grid">
+                    <div style="display:grid; place-items:center;">
+                        <!-- Inline SVG Developer Illustration -->
+                        <svg viewBox="0 0 360 240" width="100%" style="max-width:340px;"
+                            aria-label="Developer workspace illustration">
+                            <rect x="24" y="22" width="312" height="190" rx="18" fill="#0d1324"
+                                stroke="rgba(129,140,248,0.45)" stroke-width="2" />
+                            <circle cx="52" cy="46" r="5" fill="#ef4444" />
+                            <circle cx="68" cy="46" r="5" fill="#f59e0b" />
+                            <circle cx="84" cy="46" r="5" fill="#10b981" />
+                            <rect x="48" y="74" width="110" height="10" rx="5" fill="#818cf8" opacity="0.85" />
+                            <rect x="48" y="96" width="175" height="8" rx="4" fill="#38bdf8" opacity="0.65" />
+                            <rect x="48" y="114" width="142" height="8" rx="4" fill="#34d399" opacity="0.65" />
+                            <rect x="48" y="132" width="198" height="8" rx="4" fill="#94a3b8" opacity="0.45" />
+                            <rect x="232" y="74" width="80" height="80" rx="14" fill="rgba(34,211,238,0.12)"
+                                stroke="#22d3ee" stroke-width="1.5" />
+                            <text x="272" y="122" text-anchor="middle" fill="#22d3ee"
+                                font-family="JetBrains Mono, monospace" font-size="22"
+                                font-weight="700">&lt;/&gt;</text>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <p style="color:var(--text-secondary); margin-bottom:1rem;">
+                            I enjoy turning complex problems into clear, maintainable software. Learning
+                            <strong>C</strong> and <strong>C++</strong> taught me memory management, pointers,
+                            templates, and binary file streams, while <strong>Java</strong> reinforced structured
+                            object-oriented design.
+                        </p>
+                        <p style="color:var(--text-muted);">
+                            On the web side, I build responsive interfaces using <strong>HTML5</strong>,
+                            <strong>CSS3</strong>, <strong>Bootstrap</strong>, <strong>JavaScript</strong>, and
+                            <strong>React.js</strong>—focusing on clean layouts, interactive state, and fast
+                            performance.
+                        </p>
+
+                        <div class="stats-grid">
+                            <div>
+                                <div class="stat-val gradient-text" data-count="8">0</div>
+                                <div class="stat-label">Courses Completed</div>
+                            </div>
+                            <div>
+                                <div class="stat-val gradient-text" data-count="12" data-suffix="+">0</div>
+                                <div class="stat-label">Projects &amp; Labs</div>
+                            </div>
+                            <div>
+                                <div class="stat-val gradient-text" data-count="100" data-suffix="%">0</div>
+                                <div class="stat-label">Hands-On Practice</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         COURSES & CURRICULUM
+         ====================================================================== -->
+        <section id="courses" class="band">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="kicker">Courses &amp; Curriculum</span>
+                        <h2 class="sec-title">What I have learned</h2>
+                    </div>
+                    <div class="filter-bar" id="courseFilters">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="systems">Systems</button>
+                        <button type="button" class="filter-btn" data-filter="oop">OOP</button>
+                        <button type="button" class="filter-btn" data-filter="frontend">Frontend</button>
+                    </div>
+                </div>
+
+                <div class="courses-grid">
+                    <article class="glass course-card" data-cat="systems">
+                        <div class="course-icon" style="color:#60a5fa;">C</div>
+                        <h3>C Programming</h3>
+                        <p>Procedural programming, pointers, arrays, strings, structs, and memory fundamentals.</p>
+                        <div class="chips"><span class="chip">Pointers</span><span class="chip">Structs</span><span
+                                class="chip">Memory</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>92%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="92%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass course-card" data-cat="systems oop">
+                        <div class="course-icon" style="color:#818cf8;">C++</div>
+                        <h3>C++ Programming</h3>
+                        <p>Classes, inheritance, polymorphism, templates, and binary file I/O streams.</p>
+                        <div class="chips"><span class="chip">OOP</span><span class="chip">Templates</span><span
+                                class="chip">fstream</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>90%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass course-card" data-cat="oop">
+                        <div class="course-icon" style="color:#38bdf8;">Jv</div>
+                        <h3>Java</h3>
+                        <p>Object-oriented principles, 1D/2D matrix algorithms, and NetBeans workflows.</p>
+                        <div class="chips"><span class="chip">OOP</span><span class="chip">Matrices</span><span
+                                class="chip">NetBeans</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>86%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="86%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass course-card" data-cat="frontend oop">
+                        <div class="course-icon" style="color:#fbbf24;">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>ES6+ syntax, DOM manipulation, event handling, and localStorage apps.</p>
+                        <div class="chips"><span class="chip">ES6+</span><span class="chip">DOM</span><span
+                                class="chip">Storage</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>89%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="89%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass course-card" data-cat="frontend">
+                        <div class="course-icon" style="color:#fb923c;">H5</div>
+                        <h3>HTML5</h3>
+                        <p>Semantic document structure, accessible forms, tables, and SEO-friendly markup.</p>
+                        <div class="chips"><span class="chip">Semantic</span><span class="chip">Forms</span><span
+                                class="chip">A11y</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>95%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="95%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass course-card" data-cat="frontend">
+                        <div class="course-icon" style="color:#22d3ee;">C3</div>
+                        <h3>CSS3</h3>
+                        <p>Flexbox, CSS Grid, responsive breakpoints, custom properties, and animations.</p>
+                        <div class="chips"><span class="chip">Flexbox</span><span class="chip">Grid</span><span
+                                class="chip">Responsive</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>93%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="93%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass course-card" data-cat="frontend">
+                        <div class="course-icon" style="color:#c084fc;">BS</div>
+                        <h3>Bootstrap</h3>
+                        <p>Mobile-first 12-column grid, navbars, modals, and utility-driven UI components.</p>
+                        <div class="chips"><span class="chip">Grid</span><span class="chip">Components</span><span
+                                class="chip">Utilities</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>88%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="glass course-card" data-cat="frontend">
+                        <div class="course-icon" style="color:#22d3ee;">Rx</div>
+                        <h3>React.js</h3>
+                        <p>Reusable components, JSX, props, state management, and modern hooks.</p>
+                        <div class="chips"><span class="chip">JSX</span><span class="chip">Props</span><span
+                                class="chip">Hooks</span></div>
+                        <div class="progress-wrap">
+                            <div class="progress-meta"><span>Progress</span><span>82%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-width="82%"></div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         TECHNICAL SKILLS
+         ====================================================================== -->
+        <section id="skills" class="band">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="kicker">Technical Skills</span>
+                        <h2 class="sec-title">Toolkit &amp; capabilities</h2>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="glass skill-box">
+                        <h3>Languages</h3>
+                        <div class="pill-list">
+                            <span class="pill">C</span>
+                            <span class="pill">C++</span>
+                            <span class="pill">Java</span>
+                            <span class="pill">JavaScript (ES6+)</span>
+                        </div>
+                    </div>
+                    <div class="glass skill-box">
+                        <h3>Frontend Stack</h3>
+                        <div class="pill-list">
+                            <span class="pill">HTML5</span>
+                            <span class="pill">CSS3</span>
+                            <span class="pill">Bootstrap 5</span>
+                            <span class="pill">React.js</span>
+                        </div>
+                    </div>
+                    <div class="glass skill-box">
+                        <h3>Concepts &amp; Tools</h3>
+                        <div class="pill-list">
+                            <span class="pill">OOP</span>
+                            <span class="pill">Data Structures</span>
+                            <span class="pill">Binary File I/O</span>
+                            <span class="pill">Git &amp; GitHub</span>
+                            <span class="pill">VS Code</span>
+                            <span class="pill">NetBeans</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         PROJECTS SHOWCASE
+         ====================================================================== -->
+        <section id="projects" class="band">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="kicker">Projects Showcase</span>
+                        <h2 class="sec-title">Selected academic &amp; personal work</h2>
+                    </div>
+                    <div class="filter-bar" id="projectFilters">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="web">Web</button>
+                        <button type="button" class="filter-btn" data-filter="cpp">C++</button>
+                        <button type="button" class="filter-btn" data-filter="java">Java</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="glass project-card" data-cat="web" data-key="clones">
+                        <span class="kicker" style="margin-bottom:0;">Web Dev</span>
+                        <h3>Zando &amp; ACLEDA Header Clones</h3>
+                        <p>Responsive commercial and banking navigation bars crafted with Flexbox, Grid, and media
+                            queries.</p>
+                        <div class="project-foot"><span class="chip">HTML5</span><span class="chip">CSS3</span><span
+                                class="chip">Bootstrap</span></div>
+                    </article>
+
+                    <article class="glass project-card" data-cat="web" data-key="jsapps">
+                        <span class="kicker" style="margin-bottom:0;">Web Dev</span>
+                        <h3>Calculator, Counter &amp; Student Table</h3>
+                        <p>Interactive vanilla JavaScript apps with live DOM updates, filtering, and localStorage
+                            persistence.</p>
+                        <div class="project-foot"><span class="chip">JavaScript</span><span class="chip">DOM</span><span
+                                class="chip">localStorage</span></div>
+                    </article>
+
+                    <article class="glass project-card" data-cat="cpp" data-key="binfile">
+                        <span class="kicker" style="margin-bottom:0;">C++</span>
+                        <h3>Binary File Manager</h3>
+                        <p>Menu-driven CRUD record system built with C++ binary file streams for persistent storage.</p>
+                        <div class="project-foot"><span class="chip">C++</span><span class="chip">fstream</span><span
+                                class="chip">CRUD</span></div>
+                    </article>
+
+                    <article class="glass project-card" data-cat="cpp" data-key="arraylist">
+                        <span class="kicker" style="margin-bottom:0;">C++</span>
+                        <h3>Custom ArrayList&lt;T&gt; Template</h3>
+                        <p>Generic dynamic array with manual resizing, sorting, searching, updating, and deletion.</p>
+                        <div class="project-foot"><span class="chip">Templates</span><span
+                                class="chip">Memory</span><span class="chip">C++</span></div>
+                    </article>
+
+                    <article class="glass project-card" data-cat="cpp" data-key="oop">
+                        <span class="kicker" style="margin-bottom:0;">C++</span>
+                        <h3>ATM &amp; MediaPlayer OOP</h3>
+                        <p>Multiple-inheritance banking simulation and polymorphic media player using virtual methods.
+                        </p>
+                        <div class="project-foot"><span class="chip">OOP</span><span
+                                class="chip">Polymorphism</span><span class="chip">C++</span></div>
+                    </article>
+
+                    <article class="glass project-card" data-cat="java" data-key="java">
+                        <span class="kicker" style="margin-bottom:0;">Java</span>
+                        <h3>Array &amp; Matrix Processor</h3>
+                        <p>Java console utilities for 1D/2D matrix operations, Scanner validation, and clean modular
+                            flow.</p>
+                        <div class="project-foot"><span class="chip">Java</span><span class="chip">Matrices</span><span
+                                class="chip">NetBeans</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         GLOWING LEARNING TIMELINE
+         ====================================================================== -->
+        <section id="timeline" class="band">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="kicker">Learning Timeline</span>
+                        <h2 class="sec-title">Progression milestones</h2>
+                    </div>
+                </div>
+
+                <div class="timeline">
+                    <div class="glass tl-item">
+                        <div class="tl-time">Phase 01 • Foundations</div>
+                        <h3>C Programming &amp; Algorithmic Logic</h3>
+                        <p>Mastered pointers, memory layout, control structures, and problem-solving discipline.</p>
+                    </div>
+                    <div class="glass tl-item">
+                        <div class="tl-time">Phase 02 • OOP &amp; Data Structures</div>
+                        <h3>C++ Templates, Binary I/O &amp; Java</h3>
+                        <p>Built custom containers, binary file CRUD managers, OOP simulations, and matrix processors.
+                        </p>
+                    </div>
+                    <div class="glass tl-item">
+                        <div class="tl-time">Phase 03 • Modern Frontend</div>
+                        <h3>HTML5, CSS3, Bootstrap, JavaScript &amp; React.js</h3>
+                        <p>Developed responsive interfaces, interactive DOM applications, and component-based UIs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         PRINTABLE INTERACTIVE CV / RESUME (#cv)
+         ====================================================================== -->
+        <section id="cv" class="band">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="kicker">Curriculum Vitae</span>
+                        <h2 class="sec-title">Interactive &amp; Printable CV</h2>
+                    </div>
+                    <div class="filter-bar">
+                        <button type="button" class="btn btn-ghost btn-sm" id="cvCustomizeBtn">Quick Customize</button>
+                        <button type="button" class="btn btn-primary btn-sm" id="printCvBtn">Print / Save PDF</button>
+                    </div>
+                </div>
+
+                <article class="glass cv-sheet">
+                    <aside class="cv-side">
+                        <h3 class="cv-name gradient-text" id="cvName">Sreyleak Lam</h3>
+                        <div class="cv-role" id="cvRole">CS Student &amp; Web Developer</div>
+
+                        <div class="cv-block">
+                            <h4 class="cv-heading">Contact</h4>
+                            <div class="cv-list">
+                                <span id="cvLocation">Phnom Penh, Cambodia</span>
+                                <span id="cvEmail">sreyleak.lam@example.com</span>
+                                <span id="cvPhone">+855 12 345 678</span>
+                                <span id="cvGithub">github.com/sreyleaklam</span>
+                            </div>
+                        </div>
+
+                        <div class="cv-block">
+                            <h4 class="cv-heading">Education</h4>
+                            <div class="cv-list">
+                                <strong style="color:var(--text);" id="cvDegree">B.Sc. in Computer Science</strong>
+                                <span id="cvUniversity">Your University Name</span>
+                                <span id="cvGradYear">Expected 2027</span>
+                            </div>
+                        </div>
+
+                        <div class="cv-block">
+                            <h4 class="cv-heading">Skills</h4>
+                            <div class="pill-list">
+                                <span class="pill">C</span><span class="pill">C++</span><span class="pill">Java</span>
+                                <span class="pill">JavaScript</span><span class="pill">HTML5</span><span
+                                    class="pill">CSS3</span>
+                                <span class="pill">Bootstrap</span><span class="pill">React.js</span>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="cv-main">
+                        <div class="cv-block">
+                            <h4 class="cv-heading">Profile Objective</h4>
+                            <p style="color:var(--text-muted); font-size:0.92rem;">
+                                Motivated developer with strong fundamentals in C, C++, and Java, paired with hands-on
+                                experience building responsive web applications using HTML5, CSS3, Bootstrap,
+                                JavaScript, and React.js.
+                            </p>
+                        </div>
+
+                        <div class="cv-block">
+                            <h4 class="cv-heading">Completed Courses</h4>
+                            <div class="pill-list">
+                                <span class="pill">C Programming</span>
+                                <span class="pill">C++ (OOP &amp; Templates)</span>
+                                <span class="pill">Java</span>
+                                <span class="pill">JavaScript (ES6+)</span>
+                                <span class="pill">HTML5</span>
+                                <span class="pill">CSS3</span>
+                                <span class="pill">Bootstrap</span>
+                                <span class="pill">React.js</span>
+                            </div>
+                        </div>
+
+                        <div class="cv-block">
+                            <h4 class="cv-heading">Featured Projects</h4>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <span class="cv-entry-title">Zando &amp; ACLEDA Header Clones</span>
+                                    <span class="cv-entry-stack">HTML5 • CSS3 • Bootstrap</span>
+                                </div>
+                                <p>Built responsive navigation headers with Flexbox, Grid, and mobile-first breakpoints.
+                                </p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <span class="cv-entry-title">Interactive JS Apps &amp; Student Table</span>
+                                    <span class="cv-entry-stack">JavaScript • DOM • localStorage</span>
+                                </div>
+                                <p>Created a calculator, keyboard counter, and persistent student management table.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <span class="cv-entry-title">C++ Binary File Manager &amp; ArrayList&lt;T&gt;</span>
+                                    <span class="cv-entry-stack">C++ • fstream • Templates</span>
+                                </div>
+                                <p>Implemented binary CRUD persistence and a generic dynamic array with sorting &amp;
+                                    search.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <span class="cv-entry-title">ATM &amp; MediaPlayer OOP + Java Matrices</span>
+                                    <span class="cv-entry-stack">C++ • Java • NetBeans</span>
+                                </div>
+                                <p>Designed polymorphic OOP simulations and multi-dimensional array algorithms.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         CONTACT FORM
+         ====================================================================== -->
+        <section id="contact" class="band">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <span class="kicker">Contact</span>
+                        <h2 class="sec-title">Get in touch</h2>
+                    </div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="glass" style="padding:2rem;">
+                        <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:0.6rem;">Direct Details</h3>
+                        <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:1.2rem;">
+                            Open to software engineering internships, frontend roles, and collaborative builds.
+                        </p>
+                        <div class="cv-list">
+                            <div><strong style="color:var(--text);">Email:</strong> <span
+                                    id="contactEmail">sreyleak.lam@example.com</span></div>
+                            <div><strong style="color:var(--text);">Location:</strong> <span id="contactLocation">Phnom
+                                    Penh, Cambodia</span></div>
+                            <div><strong style="color:var(--text);">GitHub:</strong> <span
+                                    id="contactGithub">github.com/sreyleaklam</span></div>
+                        </div>
+                    </div>
+
+                    <form class="glass" style="padding:2rem;" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="cName">Your Name</label>
+                            <input type="text" id="cName" class="form-control" placeholder="Jane Doe" />
+                            <div class="form-error" id="errName"></div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="cEmail">Email Address</label>
+                            <input type="email" id="cEmail" class="form-control" placeholder="jane@example.com" />
+                            <div class="form-error" id="errEmail"></div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="cMessage">Message</label>
+                            <textarea id="cMessage" class="form-control"
+                                placeholder="Tell me about your team or project..."></textarea>
+                            <div class="form-error" id="errMsg"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <span>&copy; 2026 <span id="footerName">Sreyleak Lam</span>. All rights reserved.</span>
+            <span>HTML5 • CSS3 • JavaScript</span>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-backdrop" id="projModal" role="dialog" aria-modal="true">
+        <div class="glass modal-card">
+            <button type="button" class="modal-close" id="projClose" aria-label="Close">&times;</button>
+            <span class="kicker" id="pmCat">Category</span>
+            <h3 id="pmTitle" style="font-size:1.5rem; font-weight:800; margin-bottom:0.6rem;">Title</h3>
+            <p id="pmDesc" style="color:var(--text-muted); margin-bottom:1rem;"></p>
+            <div class="pill-list" id="pmTags" style="margin-bottom:1rem;"></div>
+            <ul id="pmPoints"
+                style="padding-left:1.2rem; list-style:disc; color:var(--text-secondary); display:grid; gap:0.4rem;">
+            </ul>
+        </div>
+    </div>
+
+    <!-- Quick Customize Modal -->
+    <div class="modal-backdrop" id="custModal" role="dialog" aria-modal="true">
+        <div class="glass modal-card">
+            <button type="button" class="modal-close" id="custClose" aria-label="Close">&times;</button>
+            <span class="kicker">Personalize</span>
+            <h3 style="font-size:1.4rem; font-weight:800; margin-bottom:1rem;">Quick Customize Profile &amp; CV</h3>
+            <form id="custForm">
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label class="form-label" for="fName">Full Name</label>
+                        <input type="text" id="fName" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="fRole">Role</label>
+                        <input type="text" id="fRole" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="fEmail">Email</label>
+                        <input type="email" id="fEmail" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="fPhone">Phone</label>
+                        <input type="text" id="fPhone" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="fLoc">Location</label>
+                        <input type="text" id="fLoc" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="fGithub">GitHub</label>
+                        <input type="text" id="fGithub" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="fUni">University</label>
+                        <input type="text" id="fUni" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="fGrad">Graduation</label>
+                        <input type="text" id="fGrad" class="form-control" />
+                    </div>
+                </div>
+                <div style="display:flex; gap:0.65rem;">
+                    <button type="submit" class="btn btn-primary btn-sm">Save Changes</button>
+                    <button type="button" class="btn btn-ghost btn-sm" id="resetProfileBtn">Reset Defaults</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">Saved!</div>
+</body>
+<script src="./script.js"></script>
+</html>
